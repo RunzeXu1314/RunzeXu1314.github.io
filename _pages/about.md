@@ -32,3 +32,28 @@ I am a Postdoctoral Fellow focusing on **Water-AI** at [The Hong Kong University
 My research bridges **artificial intelligence and environmental engineering**, with a focus on domain-specialized small-scale language models (such as **BioWater** for biological wastewater treatment), interpretable automated machine learning (AutoML), deep learning for fluorescence excitation-emission matrix (EEM) spectra, and mechanistic–data-driven hybrid modeling for full-scale wastewater treatment systems.
 
 I have authored **1 book chapter** and **44 peer-reviewed SCI papers** (including 14 first-authored and 4 corresponding-authored papers) in journals such as *Water Research*, *Chemical Engineering Journal*, *ACS ES&T Engineering*, *npj Clean Water*, and *Bioresource Technology*, accumulating **over 1,500 citations** with an **h-index of 24**. I currently serve on the Youth Editorial Board of *Innovations in Water Treatment* and am a member of the **Rising Water Star** program of the IWA Young Water Professionals China Chapter.
+
+<iframe id="stream-background" src="{{ '/assets/background/wastewater-stream.html' | relative_url }}" title="Interactive wastewater stream"></iframe>
+<button id="stream-toggle" type="button" aria-pressed="false">Explore background</button>
+<style>
+html { background: #05070a; }
+body { background: transparent !important; }
+#stream-background { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; z-index: 0; }
+body > .container[role="main"] { position: relative; z-index: 1; background: color-mix(in srgb, var(--global-bg-color) 93%, transparent); padding: 1.5rem; border-radius: 14px; }
+#stream-toggle { position: fixed; right: 1rem; bottom: 3rem; z-index: 1100; padding: .5rem .8rem; border: 1px solid #aaa; border-radius: 999px; background: #151b22; color: white; cursor: pointer; }
+body.stream-explore > header, body.stream-explore > .container[role="main"], body.stream-explore > footer { display: none !important; }
+</style>
+<script>
+(() => {
+  const background = document.getElementById('stream-background');
+  const toggle = document.getElementById('stream-toggle');
+  document.body.prepend(background);
+  document.body.append(toggle);
+  toggle.addEventListener('click', () => {
+    const exploring = document.body.classList.toggle('stream-explore');
+    toggle.setAttribute('aria-pressed', String(exploring));
+    toggle.textContent = exploring ? 'Return to page' : 'Explore background';
+  });
+})();
+</script>
+
