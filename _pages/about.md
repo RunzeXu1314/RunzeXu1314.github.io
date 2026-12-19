@@ -6,7 +6,7 @@ subtitle: Postdoc for Water-AI · <a href='https://hkust.edu.hk/'>The Hong Kong 
 
 profile:
   align: right
-  # image: prof_pic.jpg
+  image: Gemini_Generated_Image_1c8d257b.jpeg
   image_circular: false
   more_info: >
     <p>The Hong Kong University of Science and Technology</p>
