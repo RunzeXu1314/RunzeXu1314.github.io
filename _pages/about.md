@@ -6,7 +6,7 @@ subtitle: Postdoc for Water-AI · <a href='https://hkust.edu.hk/'>The Hong Kong 
 
 profile:
   align: right
-  # image: prof_pic.jpg # 将你的个人照片命名为 prof_pic.jpg 放入 assets/img/ 后取消注释
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>The Hong Kong University of Science and Technology</p>
