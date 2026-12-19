@@ -39,7 +39,8 @@ I have authored **1 book chapter** and **44 peer-reviewed SCI papers** (includin
 html { background: #05070a; }
 body { background: transparent !important; }
 #stream-background { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; z-index: 0; }
-body > .container[role="main"] { position: relative; z-index: 1; background: color-mix(in srgb, var(--global-bg-color) 93%, transparent); padding: 1.5rem; border-radius: 14px; }
+#navbar { background: var(--global-bg-color) !important; opacity: 1 !important; box-shadow: 0 14px 0 #05070a; }
+body > .container[role="main"] { margin-top: 5rem !important; position: relative; z-index: 1; background: color-mix(in srgb, var(--global-bg-color) 93%, transparent); padding: 1.5rem; border-radius: 14px; }
 #stream-toggle { position: fixed; right: 1rem; bottom: 3rem; z-index: 1100; padding: .5rem .8rem; border: 1px solid #aaa; border-radius: 999px; background: #151b22; color: white; cursor: pointer; }
 body.stream-explore > header, body.stream-explore > .container[role="main"], body.stream-explore > footer { display: none !important; }
 </style>
