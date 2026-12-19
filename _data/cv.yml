@@ -7,8 +7,7 @@ cv:
   image: ""
   summary: >
     Postdoctoral Fellow for Water-AI at The Hong Kong University of Science and Technology (HKUST).
-    Author of 1 book chapter and 44 peer-reviewed SCI papers (14 first-authored, 4 corresponding-authored),
-    with over 1,500 citations and an h-index of 24.
+    ResearchGate lists 48 articles, 1,594 citations, and an h-index of 24 as of December 19, 2026. The October 2026 CV reports one book chapter and 14 first-authored and 4 corresponding-authored SCI papers.
 
   social_networks:
     - network: GitHub
@@ -48,20 +47,16 @@ cv:
         end_date: 2017-06
 
     Competitive Grants:
-      - name: National Natural Science Foundation of China (Grant No. 52400032)
-        summary: "Role: Principal Investigator (Host) · Funding: ¥300,000"
-
-      - name: Jiangsu Funding Program for Excellent Postdoctoral Talent (Grant No. 2024ZB687)
-        summary: "Role: Principal Investigator (Host) · Funding: ¥300,000"
-
-      - name: Natural Science Foundation of Jiangsu Province (Grant No. BK2041534)
-        summary: "Role: Principal Investigator (Host) · Funding: ¥200,000"
-
-      - name: China Postdoctoral Science Foundation (Grant No. 2025T180352)
-        summary: "Role: Principal Investigator (Host) · Funding: ¥180,000"
-
-      - name: China Postdoctoral Science Foundation (Grant No. 2024M750744)
-        summary: "Role: Principal Investigator (Host) · Funding: ¥80,000"
+      - label: National Natural Science Foundation of China (Grant No. 52400032)
+        details: "Role: Host · Funding: ¥300,000"
+      - label: Jiangsu Funding Program for Excellent Postdoctoral Talent (Grant No. 2024ZB687)
+        details: "Role: Host · Funding: ¥300,000"
+      - label: Natural Science Foundation of Jiangsu Province (Grant No. BK2041534)
+        details: "Role: Host · Funding: ¥200,000"
+      - label: China Postdoctoral Science Foundation (Grant No. 2025T180352)
+        details: "Role: Host · Funding: ¥180,000"
+      - label: China Postdoctoral Science Foundation (Grant No. 2024M750744)
+        details: "Role: Host · Funding: ¥80,000"
 
     Awards:
       - title: China Environmental Protection Federation Science and Technology Progress Award (First Prize)
@@ -91,11 +86,7 @@ cv:
         date: 2020
 
     Service & Memberships:
-      - company: Innovations in Water Treatment
-        position: Youth Editorial Board Member
-
-      - company: IWA Young Water Professionals China Chapter
-        position: Member, Rising Water Star Program
-        start_date: 2023-07
-        end_date: 2026-06
-        summary: "Supervisor: Prof. Xu Wang, Harbin Institute of Technology, Shenzhen"
+      - label: Innovations in Water Treatment
+        details: Youth Editorial Board Member
+      - label: IWA Young Water Professionals China Chapter
+        details: "Member, Rising Water Star Program (July 2023–June 2026). Supervisor: Prof. Xu Wang, Harbin Institute of Technology, Shenzhen"
