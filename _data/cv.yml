@@ -48,19 +48,19 @@ cv:
         end_date: 2017-06
 
     Competitive Grants:
-      - name: National Natural Science Foundation of China (Grant No. 52400032)
+      - title: National Natural Science Foundation of China (Grant No. 52400032)
         summary: "Role: Principal Investigator (Host) · Funding: ¥300,000"
 
-      - name: Jiangsu Funding Program for Excellent Postdoctoral Talent (Grant No. 2024ZB687)
+      - title: Jiangsu Funding Program for Excellent Postdoctoral Talent (Grant No. 2024ZB687)
         summary: "Role: Principal Investigator (Host) · Funding: ¥300,000"
 
-      - name: Natural Science Foundation of Jiangsu Province (Grant No. BK2041534)
+      - title: Natural Science Foundation of Jiangsu Province (Grant No. BK2041534)
         summary: "Role: Principal Investigator (Host) · Funding: ¥200,000"
 
-      - name: China Postdoctoral Science Foundation (Grant No. 2025T180352)
+      - title: China Postdoctoral Science Foundation (Grant No. 2025T180352)
         summary: "Role: Principal Investigator (Host) · Funding: ¥180,000"
 
-      - name: China Postdoctoral Science Foundation (Grant No. 2024M750744)
+      - title: China Postdoctoral Science Foundation (Grant No. 2024M750744)
         summary: "Role: Principal Investigator (Host) · Funding: ¥80,000"
 
     Awards:
