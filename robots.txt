@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://runzexu1314.github.io/sitemap.xml
