@@ -1,9 +1,38 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"Water Res.":
+  url: https://www.sciencedirect.com/journal/water-research
+  color: "#005a9c"
 
-"Vision":
-  color: "#009f36"
+"CEJ":
+  url: https://www.sciencedirect.com/journal/chemical-engineering-journal
+  color: "#0b7285"
+
+"ACS ES&T Eng.":
+  url: https://pubs.acs.org/journal/aeecco
+  color: "#1c7ed6"
+
+"npj Clean Water":
+  url: https://www.nature.com/npjcleanwater/
+  color: "#2b8a3e"
+
+"Bioresour. Technol.":
+  url: https://www.sciencedirect.com/journal/bioresource-technology
+  color: "#5c940d"
+
+"J. Environ. Manage.":
+  url: https://www.sciencedirect.com/journal/journal-of-environmental-management
+  color: "#2f9e44"
+
+"STOTEN":
+  url: https://www.sciencedirect.com/journal/science-of-the-total-environment
+  color: "#087f5b"
+
+"CEJ Adv.":
+  url: https://www.sciencedirect.com/journal/chemical-engineering-journal-advances
+  color: "#364fc7"
+
+"Book Chapter":
+  color: "#5f3dc4"

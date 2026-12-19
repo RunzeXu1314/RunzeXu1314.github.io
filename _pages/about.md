@@ -2,33 +2,33 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Postdoc for Water-AI · <a href='https://hkust.edu.hk/'>The Hong Kong University of Science and Technology (HKUST)</a>
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  # image: prof_pic.jpg # 将你的个人照片命名为 prof_pic.jpg 放入 assets/img/ 后取消注释
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>The Hong Kong University of Science and Technology</p>
+    <p>Clear Water Bay, Kowloon, Hong Kong</p>
+    <p>Email: runzexu@ust.hk</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Postdoctoral Fellow focusing on **Water-AI** at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), supervised by [Prof. Guanghao Chen](https://researchportal.hkust.edu.hk/en/persons/guanghao-chen/). Previously, I completed postdoctoral research (2023–2026) and earned my Ph.D. in Municipal Engineering (2017–2023) and B.S. in Environmental Engineering (2013–2017) at Hohai University, supervised by Prof. Peifang Wang, Prof. Jiashun Cao, and Prof. Fang Fang.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research bridges **artificial intelligence and environmental engineering**, with a focus on domain-specialized small-scale language models (such as **BioWater** for biological wastewater treatment), interpretable automated machine learning (AutoML), deep learning for fluorescence excitation-emission matrix (EEM) spectra, and mechanistic–data-driven hybrid modeling for full-scale wastewater treatment systems.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I have authored **1 book chapter** and **44 peer-reviewed SCI papers** (including 14 first-authored and 4 corresponding-authored papers) in journals such as *Water Research*, *Chemical Engineering Journal*, *ACS ES&T Engineering*, *npj Clean Water*, and *Bioresource Technology*, accumulating **over 1,500 citations** with an **h-index of 24**. I currently serve on the Youth Editorial Board of *Innovations in Water Treatment* and am a member of the **Rising Water Star** program of the IWA Young Water Professionals China Chapter.

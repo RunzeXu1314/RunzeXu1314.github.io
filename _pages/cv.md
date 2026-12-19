@@ -3,10 +3,10 @@ layout: cv
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
+nav_order: 3
+# cv_pdf: /assets/pdf/Runze_Xu_CV.pdf # 将简历 PDF 放入 assets/pdf/ 后取消注释即可显示下载按钮
+cv_format: rendercv
+description: Curriculum Vitae of Runze Xu, Postdoctoral Fellow for Water-AI at HKUST.
 toc:
   sidebar: left
 ---

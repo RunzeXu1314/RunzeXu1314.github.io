@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2024-10-01 09:00:00+0800
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+Honored to receive the **First Prize of the China Environmental Protection Federation Science and Technology Progress Award** (Ranked 6/10) and the **2023 Best Award** in *ACS ES&T Engineering*.
