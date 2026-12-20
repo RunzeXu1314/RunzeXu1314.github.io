@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Representative publications and book chapter of Runze Xu (44 SCI papers, 1 book chapter, 1500+ citations, h-index = 24).
+description: Representative publications and book chapter of Runze Xu.
 nav: true
 nav_order: 2
 ---

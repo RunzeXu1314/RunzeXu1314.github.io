@@ -93,6 +93,10 @@ body.stream-explore > header, body.stream-explore > .container[role="main"], bod
 (() => {
   const background = document.getElementById('stream-background');
   const toggle = document.getElementById('stream-toggle');
+  const titleEl = document.querySelector('h1.post-title');
+  if (titleEl && titleEl.textContent.trim() === 'Runze Xu') {
+    titleEl.innerHTML = 'Runze <span class="font-weight-bold">Xu</span>';
+  }
   document.body.prepend(background);
   document.body.append(toggle);
   toggle.addEventListener('click', () => {
