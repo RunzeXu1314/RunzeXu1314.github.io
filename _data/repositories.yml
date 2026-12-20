@@ -3,4 +3,8 @@ github_users:
 
 repo_description_lines_max: 2
 
-github_repos: []
+github_repos:
+  - RunzeXu1314/TIMELINE.STREAM
+  - RunzeXu1314/Scientific_benchmark_BioWater
+  - RunzeXu1314/FFI-Net
+  - RunzeXu1314/RunzeXu1314.github.io
