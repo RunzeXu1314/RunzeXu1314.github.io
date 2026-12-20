@@ -51,12 +51,12 @@ My work has appeared in journals including *Water Research*, *Chemical Engineeri
 .ts-journal-card{position:relative;margin:1rem 0 1.75rem;padding:1.6rem 1.75rem;border-radius:12px;border:1px solid rgba(255,255,255,0.14);background:radial-gradient(ellipse at 92% 10%,rgba(76,194,223,0.12),transparent 52%),radial-gradient(ellipse at 85% 95%,rgba(237,196,120,0.08),transparent 48%),linear-gradient(135deg,#070d18 0%,#0f1623 100%);color:#e8edf3;box-shadow:0 14px 34px rgba(0,0,0,0.28);cursor:pointer;transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease}
 .ts-journal-card:hover,.ts-journal-card:focus-visible{border-color:rgba(76,194,223,0.52);transform:translateY(-2px);box-shadow:0 18px 40px rgba(0,0,0,0.34);outline:none}
 .ts-jc-title{font-family:"Roboto Slab",Georgia,serif;font-size:1.75rem;line-height:1.2;letter-spacing:-0.01em;color:#ffffff;margin-bottom:.35rem}
-.ts-jc-title strong{font-weight:700}
+.ts-jc-title strong{font-weight:700;color:#ffffff !important}
 .ts-jc-light{font-weight:300;color:#edf2f7}
 .ts-jc-gold{font-weight:300;color:#edc478}
 .ts-jc-sub{font-size:.88rem;color:#9fb0c3;margin-bottom:.95rem}
 .ts-jc-desc{font-size:.93rem;line-height:1.68;color:#d6dee8;margin:0 0 1.25rem}
-.ts-jc-desc strong{color:#ffffff;font-weight:600}
+.ts-jc-desc strong{color:#ffffff !important;font-weight:600}
 .ts-jc-actions{display:flex;flex-wrap:wrap;gap:.65rem}
 .ts-jc-btn{display:inline-flex;align-items:center;padding:.52rem 1.05rem;border-radius:6px;font-size:.88rem;font-weight:500;text-decoration:none !important;border:1px solid rgba(255,255,255,0.2);background:rgba(16,23,36,0.78);color:#edf2f7 !important;transition:background .15s ease,border-color .15s ease,color .15s ease}
 .ts-jc-btn:hover{border-color:rgba(255,255,255,0.45);background:rgba(30,41,59,0.92);color:#ffffff !important}
