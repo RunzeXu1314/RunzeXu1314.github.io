@@ -35,6 +35,19 @@ My work has appeared in journals including *Water Research*, *Chemical Engineeri
 
 ## projects
 
+**[Timeline Engineering Observatory](https://timeline.wastewater.stream/)** — An interactive Wastewater.Stream observatory that turns wastewater treatment plant operating histories into explorable timelines. Visitors can compare an unbroken **Original** path against an alternate **Branch** shaped by three isolated AI councils (**First Council: Initiation**, **Second Council: Decision**, and **Third Council: Projection**), step inside synchronized **3D digital plants** (oxidation ditch and MBR) with 10-second simulated signals and 15-minute trailing trends, and ask **TIMELINE KEEPER** questions in their own language. Released under **MITNC-1.0** (demo timelines are read-only synthetic simulations).
+
+<div class="ts-journal-card" role="link" tabindex="0" onclick="window.open('https://timeline.wastewater.stream/','_blank','noopener')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('https://timeline.wastewater.stream/','_blank','noopener');}">
+  <div class="ts-jc-title"><strong>Timeline</strong><span class="ts-jc-light"> Engineering</span> <span class="ts-jc-gold">Observatory</span></div>
+  <div class="ts-jc-sub">Interactive Dual-Timeline &amp; 3D Digital Plant Observatory &middot; timeline.wastewater.stream &middot; MITNC-1.0</div>
+  <p class="ts-jc-desc"><em>What if we could replay a plant’s history and change one decision?</em> Explore two simulated plants over Hong Kong SAR (<strong>Chengwan</strong> and <strong>Qingyu</strong>), step inside <strong>3D digital plants</strong> to inspect 10-second signals across diverging paths, and ask <strong>TIMELINE KEEPER</strong> questions in your own language.</p>
+  <div class="ts-jc-actions">
+    <a class="ts-jc-btn ts-jc-btn-primary" href="https://timeline.wastewater.stream/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Explore Observatory &rarr;</a>
+    <a class="ts-jc-btn" href="https://github.com/RunzeXu1314/TIMELINE.ENGINEERING" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">GitHub (Private)</a>
+    <a class="ts-jc-btn" href="mailto:runzexu@ust.hk" onclick="event.stopPropagation()">Add Your Plant</a>
+  </div>
+</div>
+
 **[TIMELINE.STREAM](https://github.com/RunzeXu1314/TIMELINE.STREAM)** — An open-source multi-model desktop app (macOS Apple Silicon & Windows x64) featuring three core workflows: **Cluster Work** (where the app itself was collaboratively built by AI worker seats), **Cluster Council** (where the review rubric and rules were deliberated and drafted), and **Cluster Review** (blind, multimodal three-agent peer review that exports structured PDF reports for direct publication on Timeline.Stream Journal). Released under **MITNC-1.0** (no Claude); users can freely customize, fix bugs, or add non-Claude APIs such as DeepSeek, Kimi, and GLM.
 
 <div class="ts-journal-card" role="link" tabindex="0" onclick="window.open('https://github.com/RunzeXu1314/TIMELINE.STREAM','_blank','noopener')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('https://github.com/RunzeXu1314/TIMELINE.STREAM','_blank','noopener');}">
