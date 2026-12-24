@@ -83,6 +83,7 @@ My work has appeared in journals including *Water Research*, *Chemical Engineeri
 .ts-jc-sub{font-size:.88rem;color:#9fb0c3;margin-bottom:.95rem}
 .ts-jc-desc{font-size:.93rem;line-height:1.68;color:#d6dee8;margin:0 0 1.25rem}
 .ts-jc-desc strong{color:#ffffff !important;font-weight:600}
+.ts-jc-desc em{color:#f3d28f !important;font-style:italic}
 .ts-jc-actions{display:flex;flex-wrap:wrap;gap:.65rem}
 .ts-jc-btn{display:inline-flex;align-items:center;padding:.52rem 1.05rem;border-radius:6px;font-size:.88rem;font-weight:500;text-decoration:none !important;border:1px solid rgba(255,255,255,0.2);background:rgba(16,23,36,0.78);color:#edf2f7 !important;transition:background .15s ease,border-color .15s ease,color .15s ease}
 .ts-jc-btn:hover{border-color:rgba(255,255,255,0.45);background:rgba(30,41,59,0.92);color:#ffffff !important}
